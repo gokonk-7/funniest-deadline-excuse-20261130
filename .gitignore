@@ -1,0 +1,11 @@
+# make.fun kit files -- never commit these
+kit/
+kit.tar.gz
+competition_raw.json
+competition.json
+requirements.json
+
+# local test output
+/output/
+*.pyc
+__pycache__/
